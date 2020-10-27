@@ -34,3 +34,52 @@ return (
 여기서 `WrapDiv`는 display:flex 속성을 가지고 있다.    
 button으로 먼저 감싸면 안에 div는 display 속성을 주어도 문제없이 잘 정렬이 된다.
 
+전체 코드는 다음과 같다.
+
+```
+import React from 'react';
+import { Link } from 'react-router-dom';
+import styled from "styled-components";
+
+const MyLink = styled(Link) `
+    text-decoration:none;
+` 
+
+const MyButton = styled.button  `
+    background-color:white;
+    width:100px;
+    height:30px;
+    border:1px solid black;
+`
+
+const WrapDiv = styled.div `
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+`
+
+const StyledDiv = styled.div `
+    background-color:grey;
+    color:white;
+    border-radius:30px;
+    width:15px;
+    height:15px;
+    margin:3px;
+`
+
+const MilestoneButton = () => {
+    let count = 3;
+    return (
+        <MyLink to="/milestone/list">
+            <MyButton>
+                <WrapDiv>
+                     <div>milestone</div>
+                     <StyledDiv>3</StyledDiv>
+                </WrapDiv>
+            </MyButton>
+        </MyLink>
+    );
+
+}
+export default MilestoneButton;
+```
