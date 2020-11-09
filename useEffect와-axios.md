@@ -69,3 +69,9 @@ useEffect는 상태의 변화를 감지한다.
 async await가 내가 원하는 대로 되지도 않는 것 같은데, 자유롭게 axios도 쓸 수 없는데..
 
 딱히 해답을 찾은 것 같지는 않은 찜찜한 상태이다.
+
+
+참고 사이트
+- https://medium.com/javascript-in-plain-english/what-is-axios-and-how-to-use-it-with-react-1470d19e1b83
+- https://medium.com/@olaf.go/useeffect-%EC%A1%B0%EB%A6%AC%EB%B2%95-8c36952d4609
+- https://medium.com/hivelab-dev/react-js-tutorial-exam-step3-bfec609f5652
